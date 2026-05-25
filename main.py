@@ -23,16 +23,16 @@ else:
 
 # Phiếu Khám Bệnh Điện Tử
 print("\n=================================================");
-print("        PHIEU KHAM BENH DIEN TU");
+print("        PHIẾU KHÁM BỆNH ĐIỆN TỬ");
 print("=================================================");
-print("Ho va ten benh nhan :", patient_name);
-print("Tuoi                :", patient_age);
+print("Họ và tên bệnh nhân :", patient_name);
+print("Tuổi                :", patient_age);
 print("SpO2                :", spo2_level, "%");
-print("Nhip tim            :", heart_rate, "nhip/phút");
-print("Co BHYT             :", has_insurance);
+print("Nhịp tim            :", heart_rate, "nhip/phút");
+print("Có BHYT             :", has_insurance);
 print("-------------------------------------------------");
-print("KET QUA PHAN LUONG   :",triage_result );
-print("TAM UNG VIEN PHI     :", hospital_fee, "VND");
+print("Kết quả   :",triage_result );
+print("Tạm ứng viện phí     :", hospital_fee, "VND");
 print("=================================================");
 
 
